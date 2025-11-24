@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Módulo 2 - Algoritmos Básicos</title> 
+  <link rel="stylesheet" href="estilizacao.css">
+  <link rel="icon" href="imagens/favcon_.ico" type="image/x-icon">
+</head>
+<body>
+  <header>
+    <div class="logo">
+      <button class="logo-btn" onclick="window.location.href='index.html'">
+        <img src="imagens/logo.png" alt="ByteClub Logo">
+      </button>
+    </div>
+    <nav>
+      <a href="index.html">Início</a>
+      <a href="forum.html">Fórum</a>
+      <a href="suporte.html">Suporte</a>
+    </nav>
+  </header>
+
+  <section class="intro" style="text-align: left;">
+    <h2>Módulo 2 - Algoritmos Básicos</h2>
+    <p>Compreenda a estrutura e lógica de algoritmos e crie soluções eficazes.</p>
+  </section>
+
+  <div class="module-grid">
+    <div>
+      <div class="video-box">
+
+        <iframe 
+            src="https://www.youtube.com/embed/GS8UiMKuth0"
+            title="Aula"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen>
+        </iframe>
+        <button class="btn btn-primary" style="width: auto;">▶ Assistir Aula</button>
+      </div>
+
+      <div class="conteudo">
+        <div class="tabs">
+          <button class="active">Teoria</button>
+        </div>
+
+        <p><strong>O Conceito de Algoritmos</strong></p><br>
+        <p>Um algoritmo é uma **sequência finita de passos bem definidos e não ambíguos** que, quando executados, resolvem um problema ou realizam uma tarefa específica. Pense nele como uma receita de bolo para o computador.</p><br>
+        
+        <p><strong>Elementos Estruturais de um Algoritmo:</strong></p><br>
+        <ul>
+          <li>“**Entrada (Input)**”: Dados necessários para iniciar o processo.</li>
+          <li>“**Processamento**”: As instruções e cálculos realizados.</li>
+          <li>“**Saída (Output)**”: O resultado final esperado após a execução.</li>
+          <li>**Variáveis e Tipos de Dados**: Como armazenar e manipular a informação (números, textos, booleanos).</li>
+        </ul><br>
+
+        <p><strong>Formas de Representação (Pseudocódigo):</strong></p><br>
+        <ol>
+          <li>**Passo a Passo (Linguagem Natural)**: Descrição simples das ações.</li>
+          <li>**Fluxograma**: Representação gráfica dos passos e decisões.</li>
+          <li>**Pseudocódigo**: Utiliza uma linguagem intermediária, mais próxima da programação.</li>
+        </ol><br>
+
+        <p><strong>Exemplo Prático (Algoritmo de Soma):</strong></p><br>
+        <ol>
+          <li>**Início**.</li>
+          <li>**Ler** o primeiro número (Variável A).</li>
+          <li>**Ler** o segundo número (Variável B).</li>
+          <li>**Calcular** a Soma = A + B.</li>
+          <li>**Exibir** o valor de Soma.</li>
+          <li>**Fim**.</li>
+        </ol><br>
+
+        <p><strong>Exercício Mental:</strong> Crie um algoritmo para verificar se um aluno foi aprovado ou reprovado (média maior ou igual a 6 é aprovação).</p>
+        </div>
+    </div>
+
+    <div class="sidebar">
+      <div class="box">
+        <h3>Atividade prática</h3>
+        <button class="btn btn-primary" onclick="window.location.href='quiz2.html'">Iniciar quiz</button>
+      </div>
+
+      <div class="box">
+        <h3>Navegação</h3>
+        <button class="btn btn-secondary" onclick="window.location.href='modulo1.html'">Módulo Anterior</button>
+        <button class="btn btn-secondary" onclick="window.location.href='modulos.html'">Módulos</button>
+        <button class="btn btn-primary" onclick="window.location.href='modulo3.html'">Próximo Módulo</button>
+      </div>
+    </div>
+
+  </div> <footer>
+    <div>
+      <strong>Nossa Equipe:</strong><br>
+      LUIS FELIPE AZEVEDO ROQUE<br>
+      LUCAS ANTÔNIO ANDRADE REIS<br>
+      JOÃO PEDRO DE AZEVEDO DOMINGUES<br>
+      HYGOR RODRIGUES DA SILVA GOMES<br>
+      LUCAS TERRA FANTONE
+    </div>
+    <div>
+      <strong>Sobre o Curso</strong><br>
+      Desenvolvido por Instituto de Tecnologia Educacional<br>
+      © 2025 DevCourse. Todos os direitos reservados.
+    </div>
+    <title>Rede Social</title>
+  
+    <div class="rede-social">
+    <strong>Siga-nos:</strong>
+    <img src="imagens/instagram.png" alt="Instagram" class="icone">
+    <a href="https://www.instagram.com/bytecluboficial" target="_blank">@bytecluboficial</a>
+  </div>
+  </footer>
+  <script>
+  const proximoModulo = document.querySelector('button[onclick*="modulo3.html"]');
+  const liberado = localStorage.getItem("modulo3Liberado");
+
+  if (!liberado) {
+    proximoModulo.disabled = true;
+    proximoModulo.textContent = "Bloqueado";
+    proximoModulo.style.backgroundColor = "#999";
+    proximoModulo.style.cursor = "not-allowed";
+  }
+</script>
+</body>
+
+</html>
+
